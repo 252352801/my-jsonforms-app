@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.cbb39376.css",
-    "main.js": "/static/js/main.e02437fb.js",
-    "static/js/453.86158f11.chunk.js": "/static/js/453.86158f11.chunk.js",
-    "index.html": "/index.html",
-    "main.cbb39376.css.map": "/static/css/main.cbb39376.css.map",
-    "main.e02437fb.js.map": "/static/js/main.e02437fb.js.map",
-    "453.86158f11.chunk.js.map": "/static/js/453.86158f11.chunk.js.map"
+    "main.css": "/my-jsonforms-app/static/css/main.cbb39376.css",
+    "main.js": "/my-jsonforms-app/static/js/main.5040fe27.js",
+    "static/js/453.86158f11.chunk.js": "/my-jsonforms-app/static/js/453.86158f11.chunk.js",
+    "index.html": "/my-jsonforms-app/index.html",
+    "main.cbb39376.css.map": "/my-jsonforms-app/static/css/main.cbb39376.css.map",
+    "main.5040fe27.js.map": "/my-jsonforms-app/static/js/main.5040fe27.js.map",
+    "453.86158f11.chunk.js.map": "/my-jsonforms-app/static/js/453.86158f11.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.cbb39376.css",
-    "static/js/main.e02437fb.js"
+    "static/js/main.5040fe27.js"
   ]
 }
