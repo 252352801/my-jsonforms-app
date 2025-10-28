@@ -18,7 +18,7 @@ function App() {
   const [data, setData] = useState(initialData);
   const [activeTab, setActiveTab] = useState('schema');
   
-  // 用于 textarea 的字符串状态
+  // 用于 textarea 的字符串状态 
   const [schemaText, setSchemaText] = useState(JSON.stringify(initialSchema, null, 2));
   const [uischemaText, setUISchemaText] = useState(JSON.stringify(initialUISchema, null, 2));
   const [dataText, setDataText] = useState(JSON.stringify(initialData, null, 2));
